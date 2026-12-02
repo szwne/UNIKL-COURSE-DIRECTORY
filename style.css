@@ -1023,3 +1023,45 @@ body {
     background: #0c2b4c;
     transform: translateY(-3px);
 }
+
+/* =====================================================
+   SHOW ALL COURSES / RESET FILTER
+===================================================== */
+
+.course-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.show-all-courses-button {
+    border: 1px solid #d6a62f;
+    background: #ffffff;
+    color: #9b7620;
+    padding: 13px 18px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.show-all-courses-button:hover {
+    background: #faf6e8;
+    border-color: #bd9021;
+    color: #806318;
+    transform: translateY(-1px);
+}
+
+@media (max-width: 650px) {
+    .course-header-actions {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .show-all-courses-button {
+        width: 100%;
+    }
+}
